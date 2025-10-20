@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Dental - Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+  <aside class="barra-lateral">
+    <div class="barra-lateral-interna">
+      <a href="#" class="icono-barra-lateral icono-inicio"><i class="fas fa-home"></i></a>
+      <div class="iconos-sociales">
+        <a href="#" class="icono-barra-lateral"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="icono-barra-lateral"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="icono-barra-lateral"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="icono-barra-lateral"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-wrapper"> 
+    <header>
+      <nav class="navegacion-principal">
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Citas</a>
+        <a href="#">Contacto</a>
+      </nav>
+      <div class="telefono-contacto">
+        <div class="circulo-icono-telefono">
+          <i class="fas fa-phone-alt"></i>
+        </div>
+        <span class="numero-telefono">(+605) 1234-56789</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="seccion-principal"> <div class="seccion-principal-izquierda"> <div class="superposicion">
+            <h2>Dedicación total a tu <br><span>Salud Dental.</span></h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed nonummy nibh euismod tincidunt ut laoreet
+              dolore magna aliquam erat volutpat.</p>
+            <div class="botones">
+              <button class="boton primario"> Reservar ahora <i class="fas fa-play-circle"></i></button>
+              <button class="boton secundario"> Leer más <i class="fas fa-play-circle"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="seccion-principal-derecha"> <h3>Reservar una Cita</h3>
+          <form class="formulario-cita">
+            <div class="grupo-formulario mitad">
+              <label for="first-name">Nombre:</label>
+              <input type="text" id="first-name" placeholder="Tu nombre*" required>
+            </div>
+            <div class="grupo-formulario mitad">
+              <label for="last-name">Apellido:</label>
+              <input type="text" id="last-name" placeholder="Tu apellido*" required>
+            </div>
+            <div class="grupo-formulario completo">
+              <label for="email">Tu correo electrónico:</label>
+              <input type="email" id="email" placeholder="Tu correo electrónico*" required>
+            </div>
+            <div class="grupo-formulario completo">
+              <label for="contact-no">Número de contacto:</label>
+              <input type="text" id="contact-no" placeholder="Tu número de contacto*" required>
+            </div>
+            <div class="grupo-formulario mitad">
+              <label for="date">Fecha</label>
+              <div class="entrada-con-icono">
+                <i class="fas fa-calendar-alt"></i>
+                <input type="text" id="date" placeholder="Fecha de la cita*" required>
+              </div>
+            </div>
+            <div class="grupo-formulario mitad">
+              <label for="time">Hora</label>
+              <div class="entrada-con-icono">
+                <i class="fas fa-clock"></i>
+                <input type="text" id="time" placeholder="Hora de la cita*" required>
+              </div>
+            </div>
+            <button type="submit" class="boton primario boton-formulario-reservar">
+              Reservar ahora <i class="fas fa-play-circle"></i>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div> </body>
+
+</html>
